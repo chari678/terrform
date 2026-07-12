@@ -1,3 +1,0 @@
-provider=aws
-ami=ami id
-instance_type=t3micro
